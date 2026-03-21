@@ -24,5 +24,8 @@ sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "any", "sqlite", "
 dashmap = "6.1.0"
 prometheus = { version = "0.14.0", default-features = false }
 
+[patch.crates-io]
+rustls-webpki = { git = "https://github.com/rustls/webpki", tag = "v/0.103.10" }
+
 [dev-dependencies]
 tempfile = "3"

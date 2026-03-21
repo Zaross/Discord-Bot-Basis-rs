@@ -3638,3 +3638,8 @@ name = "zmij"
 version = "1.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b8848ee67ecc8aedbaf3e4122217aff892639231befc6a1b58d29fff4c2cabaa"
+
+[[patch.unused]]
+name = "rustls-webpki"
+version = "0.103.10"
+source = "git+https://github.com/rustls/webpki?tag=v%2F0.103.10#348ce01c01cf8ce21199090c98853992c9c047a8"
